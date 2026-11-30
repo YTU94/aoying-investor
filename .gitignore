@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+!.env.example
+profile.json
+state/
+*.sqlite3*
+.opencode/node_modules/
+.opencode/bun.lock

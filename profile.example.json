@@ -1,0 +1,13 @@
+{
+  "timezone": "Asia/Shanghai",
+  "confirmed_interests": [],
+  "research_defaults": {
+    "horizon": "日内至约五天的波段研究",
+    "crypto_futures": ["BTCUSDT", "ETHUSDT", "SOLUSDT"],
+    "us_equities": ["NVDA", "AMD", "MU", "MSFT"]
+  },
+  "risk_per_trade": {"USDT": null, "USD": null},
+  "max_position_notional": {"USDT": null, "USD": null},
+  "approved_directions": {"crypto_futures": [], "us_equities": []},
+  "positions": null
+}
